@@ -42,15 +42,11 @@ Interview Coach 是一款基于 Claude Code 的 AI 面试辅导 Skill，能够�
 
 1. 克隆本仓库：
 ```bash
-git clone https://github.com/your-username/interview-coach.git
-cd interview-coach
+git https://github.com/lsfhuihuiff/Claude_code_skill_Interview_coach.git
+cd Claude_code_skill_Interview_coach
 ```
 
-2. 安装依赖（可选）：
-```bash
-pip install -r requirements.txt
-```
-
+2. 将其移动到.claude/skills目录下
 ### 使用方法
 
 在 Claude Code 中加载此 Skill：
@@ -71,17 +67,12 @@ pip install -r requirements.txt
 interview-coach/
 ├── SKILL.md                 # 核心 Skill 定义
 ├── README.md                # 项目介绍
-├── LICENSE                  # MIT 许可证
 ├── references/              # 参考文档
 │   ├── excavation-guide.md  # 挖掘策略指南
 │   ├── question-bank.md    # 面试题库框架
 │   ├── evaluation-rubric.md # 评估框架
 │   ├── learning-roadmap.md # 学习路径
 │   └── web-research-guide.md # 联网检索指南
-├── examples/                # 使用示例
-├── docs/                    # 详细文档
-├── tests/                   # 测试文件
-└── .github/                 # CI/CD 配置
 ```
 
 ## 文档
