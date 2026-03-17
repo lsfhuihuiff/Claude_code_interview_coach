@@ -1,0 +1,9 @@
+# Core dependencies (none required for the skill itself)
+# This is a Claude Code Skill - no runtime dependencies needed
+
+# Development dependencies (optional)
+# pytest>=7.0
+# pytest-cov>=4.0
+# black>=23.0
+# mypy>=1.0
+# ruff>=0.1.0
