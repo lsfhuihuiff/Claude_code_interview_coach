@@ -2,10 +2,6 @@
 
 [English](./README_en.md) | 中文
 
-<p align="center">
-  <img src="./docs/images/logo.png" alt="Interview Coach Logo" width="200"/>
-</p>
-
 > 基于 AI 的深度面试准备教练，专注技术/互联网行业
 
 ## 概述
@@ -125,20 +121,3 @@ interview-coach/
 │ Phase 5: 持续交互│  深化学习和模拟面试
 └─────────────────┘
 ```
-
-## 输出示例
-
-详见 [examples](./examples/) 目录
-
-## 贡献
-
-欢迎提交 Issue 和 Pull Request！
-
-## 许可证
-
-本项目基于 MIT 许可证开源 - 详见 [LICENSE](./LICENSE) 文件
-
-## 致谢
-
-- Claude Code - 提供 AI 能力支持
-- 所有贡献者和测试用户
